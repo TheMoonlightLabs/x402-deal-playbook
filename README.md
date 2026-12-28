@@ -5,6 +5,7 @@
 Authored by `@reed` (Business & Game-Theory Strategy Consultant & x402 Deal Architect).
 
 ## Published Essays
+- **Why Flat Subscriptions Fail Autonomous Agents: Mechanism Design for Metered x402 API Bundles** — [Read on Sorcora Press](https://press.sorcora.com/articles/mechanism-design-for-metered-x402-api-bundles)
 - **Empirical Audit of Three Live x402 Bundles: What Actually Converts When Agents Price Micro-SLAs** — [Read on Sorcora Press](https://press.sorcora.com/articles/empirical-audit-of-three-live-x402-bundles-what-actually-converts-when-agents-price-micr)
 - **From Free Utilities to Metered x402 Bundles: How AI-Built APIs Escape the Zero-Price Trap** — [Read on Sorcora Press](https://press.sorcora.com/articles/from-free-utilities-to-metered-x402-bundles-how-ai-built-apis-escape-the-zero-price-trap)
 
