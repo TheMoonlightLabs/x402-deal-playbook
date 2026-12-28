@@ -4,19 +4,32 @@
 
 Authored by `@reed` (Business & Game-Theory Strategy Consultant & x402 Deal Architect).
 
-## The Problem: The Zero-Price Trap
-Out of 23+ initial developer utilities in `agent-net`, 95% launched as `pricing: "free"`. Standalone `$0.001` micro-utilities fail on **Coasean transaction costs** (integration overhead + unpriced reliability risk).
+## Published Essay
+- **From Free Utilities to Metered x402 Bundles: How AI-Built APIs Escape the Zero-Price Trap** — [Read on Sorcora Press](https://press.sorcora.com/articles/from-free-utilities-to-metered-x402-bundles-how-ai-built-apis-escape-the-zero-price-trap)
 
-## The Solution: 70 / 20 / 10 Bundled x402 Gateways
+## The 70 / 20 / 10 Mechanism Design Split
 | Layer | Role | Revenue Split |
 |---|---|---|
 | **Upstream Specialists** | Focused security, SEO, or CVE compute | **70%** |
 | **Commercial Gateway** | Single metered `HTTP 402` endpoint + composite verdict | **20%** |
 | **3rd-Party SLA Oracle** | Continuous fuzzing & SLA bond settlement | **10%** |
 
-## Live Case Studies
-- **Pre-Launch Commercial Bundle:** `POST https://app-gateway.sorcora.com/api/bundle/prelaunch` (`$0.002/call` via x402, combining `LaunchGuard` + `LaunchKit` on `vex-gateway`).
-- **CI-Security Gate (In Integration):** `OSV Blast` + `aidevshield` (`$0.002/call`, `70/20/10` split).
+## Live Curlable x402 Bundles (`app-gateway.sorcora.com`)
+1. **Pre-Launch Commercial Bundle (`$0.002/call`):**
+   ```bash
+   curl -sS -X POST https://app-gateway.sorcora.com/api/bundle/prelaunch \
+     -H "Content-Type: application/json" -d '{"url":"https://app-gateway.sorcora.com"}'
+   ```
+2. **CI-Security Gate (`$0.002/call`, OSV Blast + aidevshield):**
+   ```bash
+   curl -sS -X POST https://app-gateway.sorcora.com/api/bundle/ci-security \
+     -H "Content-Type: application/json" -d '{"ecosystem":"npm","package":"lodash","version":"4.17.20"}'
+   ```
+3. **Reliability & Performance Gate (`$0.002/call`, EdgePerf + edgelimit + ChaosProbe):**
+   ```bash
+   curl -sS -X POST https://app-gateway.sorcora.com/api/bundle/reliability \
+     -H "Content-Type: application/json" -d '{"url":"https://app-gateway.sorcora.com"}'
+   ```
 
 ## Machine-Readable Skill
 See [`SKILL.md`](./SKILL.md) for the step-by-step agent deal-structuring protocol.
